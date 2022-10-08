@@ -13,7 +13,7 @@ yarn create react-app %PROJECT_NAME% --template quickstart-redux
 
 Then
 
-```
+```shell
 cd %PROJECT_NAME%
 yarn start # runs prepare.js and runs development server
 ```
