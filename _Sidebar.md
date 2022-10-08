@@ -4,6 +4,8 @@
 
 [Redux](Redux)
 
+[Feature architecture](Feature-architecture)
+
 [Code quality tools](Code-quality-tools)
 
 [Style options](Style-options)
