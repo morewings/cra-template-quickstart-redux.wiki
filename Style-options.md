@@ -31,3 +31,84 @@ const Component = () => (
   <div className={classes.wrapper}>Component</div>
 )
 ```
+
+3. Change `.lintstagedrc` to lint SCSS files instead of CSS.
+
+```json
+{
+  "*.js": [
+    "eslint --fix"
+  ],
+  "*.scss": [
+    "stylelint --fix"
+  ]
+}
+```
+
+## PostCSS watcher
+
+1. Install `postcss-cli` and related plugins:
+
+```shell
+yarn add --dev postcss-nested postcss-cli postcss-preset-env npm-run-all
+```
+
+
+2. Modify package scripts:
+
+
+```json
+{
+    "build:style": "postcss src/**/*.pcss --dir src --base src --ext css",
+    "watch:style": "yarn build:style -w",
+    "start": "npm-run-all -p watch:style start:js",
+    "start:js": "react-scripts start",
+    "build:js": "react-scripts build",
+    "build": "npm-run-all build:style build:js"
+}
+```
+
+3. Add `postcss.config.js` file in the root folder. With following configuration:
+
+```js
+const pkg = require('./package.json');
+
+module.exports = {
+  plugins: [
+    require('postcss-nested'), // handle nested selectors, like LESS or SASS
+    require('postcss-preset-env')({
+      browsers: pkg.browserslist.production, // use browsers list from production mode
+      stage: 1,
+    }),
+  ],
+};
+```
+
+4. Add rule to `.gitignore` and `.stylelintrc` to ignore all CSS files, since we are generating them.
+
+`.gitignore`
+```
+# css
+*.css
+```
+
+`.stylelintrc`
+
+```json
+{
+ "ignoreFiles": ["**/*.snap", "**/*.css"]
+}
+```
+
+5. Change `.lintstagedrc` to lint files with `.pcss` extension instead of `.css`.
+
+```json
+{
+  "*.js": [
+    "eslint --fix"
+  ],
+  "*.pcss": [
+    "stylelint --fix"
+  ]
+}
+```
