@@ -2,5 +2,5 @@ Snapshot testing done with [react-testing-library](https://testing-library.com/d
 
 ## Caveats
 
-* If pre-commit hooks not work (e.g. your code is not linted after commit), run yarn add husky in your project folder.
+* If pre-commit hooks not work (e.g. your code is not linted after commit), run `yarn add husky` in your project folder.
 * You need to [update snapshots](https://jestjs.io/docs/en/snapshot-testing#updating-snapshots) and fix failing tests to be able to commit or push your code
