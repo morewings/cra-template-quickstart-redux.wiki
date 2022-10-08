@@ -2,13 +2,13 @@
 
 Opinionated quickstart [Create React App](https://github.com/facebook/create-react-app) (CRA) template with Redux, React Testing Library, eslint and stylelint configurations.
 
-# Motivation
+## Motivation
 
 I use Create React App pretty much often. But I hate to write same boilerplate code to make Redux working and configure some other useful stuff again and again. This template contains test and eslint configurations and Redux boilerplate code, required for rapid start of your fabulous project.
 
 Due to CRA template limitations (we can change only scripts and dependencies inside generated package.json) all configuration is done by adding config files where possible.
 
-# Features
+## Features
 
 * Handles all modern JS features.
 * Includes working example [Redux](https://redux.js.org/) store configuration, features, reducers, action creators and tests.
@@ -16,3 +16,32 @@ Due to CRA template limitations (we can change only scripts and dependencies ins
 * [Eslint](https://eslint.org/) and [stylelint](https://stylelint.io/).
 * [Jest](https://jestjs.io/) and [react-testing-library](https://testing-library.com/docs/react-testing-library/intro) for testing.
 * Supports CSS modules, SASS/SCSS, Less and PostCSS.
+
+## Contents
+
+## Contents
+
+```
+├── .env # dotenv config file
+├── .eslintrc # eslint configutation
+├── .lintstagedrc # lintstaged configutation
+├── .nvmrc # required Node version
+├── .prettierrc # prettier configutation
+├── .stylelintrc # stylelint configutation
+├── README.md # this file
+├── README_CRA.md # original Readme from CRA
+├── .gitignore
+├── .huskyrc # husky configuration
+├── jsconfig.json # absolute path configuration
+├── public # public assets
+└── src
+    ├── components # React components folder
+    ├── config.js # shared config file
+    ├── features # features logic folder
+    ├── index.css
+    ├── index.js # entry point file
+    ├── serviceWorker.js # service worker boilerplate
+    ├── setupTests.js # configuration ti run jest tests
+    ├── withProvider.js # utility to generate Provider components
+    └── withReduxFeatures.js # Redux store HOC
+```
