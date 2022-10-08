@@ -1,0 +1,1 @@
+Template provides basic Redux configuration with [feature based](https://redux.js.org/style-guide/style-guide/#structure-files-as-feature-folders-or-ducks) folder structure. You can use [Redux devtools browser extension](http://extension.remotedev.io/). Template has examples of sync `src/features/counter` and async `src/features/random` Redux features and tests for them.
