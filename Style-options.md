@@ -112,3 +112,54 @@ module.exports = {
   ]
 }
 ```
+
+## Less watcher
+
+1. Install less and related plugins:
+
+```shell
+yarn add --dev less less-watch-compiler npm-run-all
+```
+
+2. Modify package scripts:
+
+```json
+{
+    "build:style": "yarn watch:style --run-once",
+    "watch:style": "less-watch-compiler src src",
+    "start": "npm-run-all -p watch:style start:js",
+    "start:js": "react-scripts start",
+    "build:js": "react-scripts build",
+    "build": "npm-run-all build:style build:js"
+}
+```
+
+3. Add rule to `.gitignore` and `.stylelintrc` to ignore all CSS files, since we are generating them.
+
+`.gitignore`
+
+```
+# css
+*.css
+```
+
+`.stylelintrc`
+
+```json
+{
+ "ignoreFiles": ["**/*.snap", "**/*.css"]
+}
+```
+
+4. Change `.lintstagedrc` to lint `.less` files instead of `.css`.
+
+```json
+{
+  "*.js": [
+    "eslint --fix"
+  ],
+  "*.less": [
+    "stylelint --fix"
+  ]
+}
+```
