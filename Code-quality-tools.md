@@ -61,3 +61,35 @@ Template extends [CRA eslint rules](https://github.com/facebook/create-react-app
   }
 ]
 ```
+
+## stylelint
+
+```shell
+yarn lint:style # runs stylelint in src directory
+yarn fix:style # runs stylelint in src directory with --fix parameter
+```
+
+Template includes [stylelint](https://stylelint.io/), to check CSS/SASS/LESS files. We are using [`stylelint-config-standard`](https://github.com/stylelint/stylelint-config-standard) rule set extended with:
+
+```js
+// Check `calc` functions formatting, required for `calc` to work in IE11
+"function-calc-no-unspaced-operator": true,
+// Custom rules (aka CSS vars) should go first
+"order/order": [
+  "custom-properties",
+  "declarations"
+],
+// Require rules to be in alphabetical order
+"order/properties-alphabetical-order": true,
+// Disallow vendor prefixes, since CRA has autoprefixer enabled
+"property-no-vendor-prefix": true,
+"media-feature-name-no-vendor-prefix": true,
+"at-rule-no-vendor-prefix": true,
+"selector-no-vendor-prefix": true,
+// Limit rules nesting for readablity purposes
+"max-nesting-depth": 3,
+// Limit selector complexity for readablity purposes
+"selector-max-compound-selectors": 5
+```
+
+Stylelint errors don't prevent build of application in development mode.
