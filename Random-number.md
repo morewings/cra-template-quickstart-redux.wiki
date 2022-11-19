@@ -1,5 +1,3 @@
-## Random
-
 Gets random number from random.org API and saves it to state. ALso saves request loading state.
 
 ## Selectors
