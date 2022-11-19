@@ -1,17 +1,21 @@
 ### [Home](https://github.com/morewings/cra-template-quickstart-redux/wiki)
 
-### [Install](Install)
+## [Install](Install)
 
-### [Redux](Redux)
+## [Redux](Redux)
 
-### [Feature architecture](Feature-architecture)
+## [Feature architecture](Feature-architecture)
 
-### [Code quality tools](Code-quality-tools)
+### [Counter](Counter)
 
-### [Style options](Style-options)
+### [Random number](Random-number)
 
-### [Testing](Testing)
+## [Code quality tools](Code-quality-tools)
 
-### [Absolute imports](Absolute-imports)
+## [Style options](Style-options)
+
+## [Testing](Testing)
+
+## [Absolute imports](Absolute-imports)
 
 
