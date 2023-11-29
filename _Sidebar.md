@@ -1,5 +1,5 @@
-* ## [Home](https://github.com/morewings/cra-template-quickstart-redux/wiki)
-* ## [Install](Install)
+* ### [Home](https://github.com/morewings/cra-template-quickstart-redux/wiki)
+* ### [Install](Install)
 * [Redux](Redux)
 * [Feature architecture](Feature-architecture)
 * [Counter](Counter)
